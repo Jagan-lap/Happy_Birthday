@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>For Versha</title>
+<title>For Varsha</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#100b2b;--royal:#35195f;--blush:#f4b8cc;--rose:#c98a7d;--gold:#ecd29a;--lav:#bfa6e8;--ivory:#fbf4e4;--mag:#e0409a;
@@ -104,14 +104,14 @@ button:disabled{opacity:.35;pointer-events:none}
 </section>
 
 <section class="page" id="cakepage">
- <h2>Make a Wish, Versha!</h2>
+ <h2>Make a Wish, Varsha!</h2>
  <div id="count" aria-live="polite"></div>
  <svg id="cake" viewBox="0 55 400 315" role="img" aria-label="Three-tier birthday cake with five candles"></svg>
  <p id="wish" aria-live="polite"></p>
 </section>
 
 <section class="page">
- <svg id="heart" viewBox="0 0 200 182" role="img" aria-label="A heart filled with the name Versha">
+ <svg id="heart" viewBox="0 0 200 182" role="img" aria-label="A heart filled with the name Varsha">
   <defs>
    <path id="hp" d="M100 170C40 125 8 92 8 55C8 27 29 8 55 8C76 8 92 20 100 38C108 20 124 8 145 8C171 8 192 27 192 55C192 92 160 125 100 170Z"/>
    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8b4a0"/><stop offset=".35" stop-color="#f27bb0"/><stop offset=".7" stop-color="#8b3fbf"/><stop offset="1" stop-color="#e0409a"/></linearGradient>
@@ -126,7 +126,7 @@ button:disabled{opacity:.35;pointer-events:none}
    <g id="names" clip-path="url(#clip)"></g>
   </g>
  </svg>
- <h1>Happy Birthday, Versha!</h1>
+ <h1>Happy Birthday, Varsha!</h1>
 </section>
 
 <section class="page">
@@ -134,7 +134,7 @@ button:disabled{opacity:.35;pointer-events:none}
   <svg class="tl" viewBox="0 0 44 44"><path d="M2 42V2H42M8 30C8 12 14 8 30 8C28 22 18 16 16 24"/></svg>
   <svg class="tr" viewBox="0 0 44 44"><path d="M2 42V2H42M8 30C8 12 14 8 30 8C28 22 18 16 16 24"/></svg>
 <!-- EDIT THE LETTER BELOW. Line breaks are kept exactly. -->
-<div id="text">My Dear Versha,
+<div id="text">My Dear Varsha,
 
 Today is a special day because it celebrates someone who deserves all the happiness, love, and beautiful moments this world has to offer.
 
@@ -148,7 +148,7 @@ I hope this little surprise brings a beautiful smile to your face.
 
 Wishing you a lifetime of happiness, love, and countless reasons to celebrate.
 
-Happy Birthday, Versha!
+Happy Birthday, Varsha!
 
 With lots of love,
 Your Special Person <span class="sig">♥</span></div>
@@ -206,7 +206,7 @@ function fillHeart(){
  let out='';
  [[19,80],[14,200],[10.5,500],[8,900],[6,2000],[4.5,3000],[3.4,3500]].forEach(([size,tries])=>{
   ctx.font=`700 ${size}px 'Cormorant Garamond', Georgia, serif`;
-  const w=ctx.measureText('VERSHA').width, h=size*.75;
+  const w=ctx.measureText('VARSHA').width, h=size*.75;
   while(tries--){
    const x=8+Math.random()*184, y=8+Math.random()*162, deg=Math.random()*90-45, a=deg*Math.PI/180;
    const cells=[]; let ok=true;
@@ -221,7 +221,7 @@ function fillHeart(){
    }
    if(!ok)continue;
    cells.forEach(k=>used.add(k));
-   out+=`<text transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${deg.toFixed(0)})" dy=".35em" text-anchor="middle" font-size="${size}" font-weight="700" fill="${cols[Math.random()*5|0]}" opacity="${(.65+Math.random()*.35).toFixed(2)}">VERSHA</text>`;
+   out+=`<text transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${deg.toFixed(0)})" dy=".35em" text-anchor="middle" font-size="${size}" font-weight="700" fill="${cols[Math.random()*5|0]}" opacity="${(.65+Math.random()*.35).toFixed(2)}">VARSHA</text>`;
   }
  });
  $('#names').innerHTML=out;
